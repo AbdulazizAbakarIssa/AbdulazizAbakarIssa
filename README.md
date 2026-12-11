@@ -1,117 +1,78 @@
-<p align="center">
-  <img src="images/profile-banner.png" width="100%" alt="Abdulaziz Abakar Issa">
-</p>
-
 <h1 align="center">Abdulaziz Abakar Issa</h1>
 <h3 align="center">📱 Mobile Software Engineer | 💻 Programmer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Mobile+Software+Engineer;Android+Software+Solutions;Firmware+%26+Troubleshooting;Programming+Enthusiast;Always+Learning+New+Technologies" />
+  <img src="images/mobile-repair.gif" width="100%" alt="Mobile software and phone repair themed animated banner" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AbdulazizAbakarlssa&label=Profile+Views&color=blue&style=for-the-badge" />
+  <a href="https://github.com/AbdulazizAbakarlssa">
+    <img src="https://img.shields.io/badge/GitHub-AbdulazizAbakarlssa-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=AbdulazizAbakarlssa&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Abdulaziz Abakar Issa**, a Mobile Software Engineer passionate about mobile technology, programming, and software development.
+Hello! I'm **Abdulaziz Abakar Issa**, a **Mobile Software Engineer** interested in mobile device software, Android systems, programming, and software development. I enjoy troubleshooting technical issues, learning new technologies, and building practical solutions.
 
-- 📱 Mobile Software Engineering.
-- 🔧 Android Firmware & Troubleshooting.
-- 💻 Programming & Software Development.
-- 🐍 Python & Machine Learning.
-- 🌐 Web Development.
-- 🚀 Always learning new technologies.
+- 📱 Mobile software and Android solutions
+- 🔧 Firmware, flashing, and smartphone troubleshooting
+- 💻 Programming and software development
+- 🌐 Web development
+- 🧠 Exploring Python and machine learning
+- 🚀 Always learning and improving my technical skills
 
----
+## 🛠️ Skills & Technologies
 
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,php,js" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,php,js,html,css,bootstrap,mysql,git,github,vscode,linux" alt="Technology skills" />
 </p>
 
-### Web Development
+### Mobile Software
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,mysql" />
-</p>
+- Android software troubleshooting
+- Firmware installation and flashing
+- Smartphone software diagnosis
+- Mobile device maintenance
 
-### Tools & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
-
-### Mobile Software Skills
-
-- Android Software Solutions
-- Firmware Flashing
-- Smartphone Troubleshooting
-- Mobile Device Maintenance
-- Android System Recovery
-
----
-
-## 🚀 Featured Projects
+## 🚀 Selected Projects
 
 | Project | Description |
 |---|---|
-| Khedmaty Platform | Electronic Services Platform |
-| Training Center System | Computer Training Management |
-| Weather Prediction | Machine Learning with Python |
-| Programming Projects | Software Development Projects |
-
----
+| **Khedmaty Platform** | An electronic platform connecting customers with service providers. |
+| **Computer Training Center System** | A web-based interface for a computer training center. |
+| **Weather Prediction** | A beginner machine-learning project using Python. |
+| **Programming Projects** | Learning projects and software experiments. |
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdulazizAbakarlssa&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulazizAbakarlssa&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdulazizAbakarlssa&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulazizAbakarlssa&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AbdulazizAbakarlssa&theme=tokyonight&hide_border=true" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=AbdulazizAbakarlssa&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
----
+## 🎯 Current Goals
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdulazizAbakarlssa&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
-
----
-
-## 🎯 My Goals
-
-- Improve Mobile Software Engineering Skills.
-- Develop Advanced Android Solutions.
-- Build Professional Software Projects.
-- Learn Artificial Intelligence.
-- Contribute to Open Source Projects.
-
----
+- Deepen my knowledge of Android software and firmware.
+- Improve my programming and software development skills.
+- Build useful, reliable technical solutions.
+- Explore artificial intelligence and machine learning.
+- Contribute to open-source projects.
 
 ## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://github.com/AbdulazizAbakarlssa">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
   </a>
 </p>
 
----
-
 <h3 align="center">⚡ Code • Repair • Innovate • Develop</h3>
-
-<p align="center">
-  Thanks for visiting my profile! ❤️
-</p>
+<p align="center">Thanks for visiting my profile! ❤️</p>
